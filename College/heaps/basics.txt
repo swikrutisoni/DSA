@@ -1,0 +1,22 @@
+A Heap is a special type of binary tree that follows two important rules:
+1. It must be a Complete Binary Tree.
+2. It must follow the Heap Property.
+
+A complete binary tree means:
+- Every level is completely filled, except possibly the last level.
+- The last level is filled from left to right.
+
+Rule 2: Heap Property
+There are two main types of heaps:
+A. Min Heap
+In a Min Heap:
+Parent node ≤ its children.
+The smallest element is always at the root.
+Every parent is smaller than or equal to its children.
+
+B. Max Heap
+In a Max Heap:
+Parent node ≥ its children.
+The largest element is always at the root.
+Every parent is greater than or equal to its children.
+
